@@ -121,17 +121,17 @@ publications:
     papers:
       - title: "<b>Seeing Beyond Feedback: Vision-Guided Precoder Restoration for Multi-User mmWave Networks</b>"
         link: ""
-        authors: "Yunseo Nam, Yubin Choi, Juhun Shin, <u>Youngwook Son</u>, Kyunghan Lee, and Saewoong Bahk"
+        authors: "Yunseo Nam, Yubin Choi, Juhun Shin, <u>Youngwook Son</u>*, Kyunghan Lee, and Saewoong Bahk"
         conference: "To appear in <em><b>IEEE INFOCOM 2027</b></em>, Honolulu, HI, USA, May 24-27, 2027. <br> (Acceptance rate: 16.7% = 400/2388)"
         
       - title: "<b>CONCORD: Coordinating Radio Scheduling and Congestion Signaling for L4S in 5G</b>"
         link: ""
-        authors: "Juhun Shin, Goodsol Lee, <u>Youngwook Son</u>, Yunseo Nam, Jeongyeup Paek, Sangtae Ha, and Kyunghan Lee"
+        authors: "Juhun Shin, Goodsol Lee, Jeongyeup Paek, <u>Youngwook Son</u>, Yunseo Nam, Sangtae Ha*, and Kyunghan Lee*"
         conference: "To appear in <em><b>IEEE INFOCOM 2027</b></em>, Honolulu, HI, USA, May 24-27, 2027. <br> (Acceptance rate: 16.7% = 400/2388)"
         
       - title: "<b>SCALE: Scalable 5G RAN Slicing for User-Centric Services</b>"
         link: ""
-        authors: "Juhun Shin, Goodsol Lee, <u>Youngwook Son</u>, Jeongyeup Paek, Sangtae Ha, and Saewoong Bahk"
+        authors: "Juhun Shin, Goodsol Lee, Jeongyeup Paek, Sangtae Ha*, <u>Youngwook Son</u>*, and Saewoong Bahk*"
         conference: "To appear in <em><b>IEEE INFOCOM 2027</b></em>, Honolulu, HI, USA, May 24-27, 2027. <br> (Acceptance rate: 16.7% = 400/2388)"
         
       - title: "<b>Unlocking Opportunistic Transmission in Datacenter Flow Control</b>"
